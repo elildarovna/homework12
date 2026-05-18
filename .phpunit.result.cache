@@ -1,0 +1,1 @@
+{"version":2,"defects":[],"times":{"Tests\\Unit\\PsychologistTest::testGetName":0.006,"Tests\\Unit\\PsychologistTest::testAdult":0.001,"Tests\\Unit\\PsychologistTest::testNotAdult":0.001,"Tests\\Unit\\PsychologistTest::testAgeProvider with data set #0":0,"Tests\\Unit\\PsychologistTest::testAgeProvider with data set #1":0,"Tests\\Unit\\PsychologistTest::testString":0.001}}
